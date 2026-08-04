@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "neu run",
+    "build": "neu build --release",
+    "build:debug": "neu build",
+    "clean": "rm -rf .tmp vue-src/node_modules/.vite vue-src/dist dist"
+  }
+}

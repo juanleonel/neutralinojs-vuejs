@@ -2,13 +2,17 @@
   "applicationId": "js.neutralino.zero",
   "version": "1.0.0",
   "defaultMode": "window",
+  "port": 0,
   "documentRoot": "/vue-src/dist/",
   "url": "/",
   "enableServer": true,
+  "exportAuthInfo": true,
   "enableNativeAPI": true,
   "nativeAllowList": [
     "app.*",
-    "filesystem.readDirectory"
+    "filesystem.readDirectory",
+    "os.*",
+    "window.*"
   ],
   "modes": {
     "window": {
@@ -27,6 +31,14 @@
     "resourcesPath": "/vue-src/dist/",
     "extensionsPath": "/extensions/",
     "binaryVersion": "6.9.0",
-    "clientVersion": "6.9.0"
+    "clientVersion": "6.9.0",
+    "frontendLibrary": {
+      "projectPath": "/vue-src/",
+      "devCommand": "pnpm run dev",
+      "buildCommand": "pnpm run build",
+      "devUrl": "http://localhost:5173",
+      "patchFile": "/vue-src/index.html",
+      "waitTimeout": 30000
+    }
   }
 }
